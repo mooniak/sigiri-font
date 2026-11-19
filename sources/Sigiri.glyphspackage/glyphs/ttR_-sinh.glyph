@@ -10,7 +10,7 @@ ref = "tt-sinh";
 },
 {
 alignment = -1;
-pos = (622,0);
+pos = (706,0);
 ref = "rasign-sinh.medium";
 }
 );
@@ -94,7 +94,7 @@ width = 61;
 );
 };
 };
-width = 625;
+width = 709;
 }
 );
 }

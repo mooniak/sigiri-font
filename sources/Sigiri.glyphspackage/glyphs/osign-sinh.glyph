@@ -7,7 +7,7 @@ layerId = m001;
 shapes = (
 {
 alignment = -1;
-pos = (710,-1);
+pos = (806,-1);
 ref = "aasign-sinh";
 },
 {
@@ -67,7 +67,7 @@ width = 144;
 );
 };
 };
-width = 968;
+width = 1099;
 }
 );
 subCategory = Spacing;

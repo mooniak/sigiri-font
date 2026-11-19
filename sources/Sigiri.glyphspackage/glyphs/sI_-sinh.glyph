@@ -6,7 +6,7 @@ layerId = m001;
 shapes = (
 {
 alignment = -1;
-pos = (732,-1);
+pos = (831,-1);
 ref = "isign-sinh.alt1";
 },
 {
@@ -54,7 +54,7 @@ width = 161;
 );
 };
 };
-width = 753;
+width = 855;
 }
 );
 }

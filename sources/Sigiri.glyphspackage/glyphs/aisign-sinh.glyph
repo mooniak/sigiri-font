@@ -11,7 +11,7 @@ ref = "esign-sinh";
 },
 {
 alignment = -1;
-pos = (498,0);
+pos = (565,0);
 ref = "esign-sinh";
 }
 );
@@ -75,7 +75,7 @@ width = 73;
 );
 };
 };
-width = 1013;
+width = 1150;
 }
 );
 subCategory = Spacing;

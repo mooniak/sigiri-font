@@ -10,7 +10,7 @@ ref = "pRa-sinh";
 },
 {
 alignment = -1;
-pos = (677,-1);
+pos = (768,-1);
 ref = "isign-sinh.alt";
 }
 );
@@ -54,7 +54,7 @@ width = 162;
 );
 };
 };
-width = 699;
+width = 793;
 }
 );
 }

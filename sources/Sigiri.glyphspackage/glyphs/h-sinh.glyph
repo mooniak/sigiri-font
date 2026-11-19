@@ -5,7 +5,7 @@ layers = (
 layerId = m001;
 shapes = (
 {
-pos = (767,-3);
+pos = (871,-3);
 ref = "virama-sinh";
 },
 {
@@ -88,7 +88,7 @@ width = 160;
 );
 };
 };
-width = 783;
+width = 889;
 }
 );
 }

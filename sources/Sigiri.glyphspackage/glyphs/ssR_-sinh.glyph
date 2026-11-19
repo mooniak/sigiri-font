@@ -11,12 +11,12 @@ ref = "ssa-sinh";
 },
 {
 alignment = -1;
-pos = (665,0);
+pos = (755,0);
 ref = "rasign-sinh.short";
 },
 {
 alignment = -1;
-pos = (698,-3);
+pos = (792,-3);
 ref = "virama-sinh";
 }
 );
@@ -88,7 +88,7 @@ width = 61;
 );
 };
 };
-width = 699;
+width = 793;
 }
 );
 }

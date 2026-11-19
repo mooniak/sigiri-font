@@ -11,7 +11,7 @@ ref = "ga-sinh";
 },
 {
 alignment = -1;
-pos = (723,-4);
+pos = (821,-5);
 ref = "virama-sinh";
 }
 );
@@ -87,7 +87,7 @@ width = 136;
 );
 };
 };
-width = 734;
+width = 833;
 }
 );
 }

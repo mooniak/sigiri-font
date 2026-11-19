@@ -6,12 +6,12 @@ layerId = m001;
 shapes = (
 {
 alignment = -1;
-pos = (494,0);
+pos = (561,0);
 ref = "e-sinh";
 },
 {
 alignment = -1;
-pos = (0,-7);
+pos = (0,-8);
 ref = "esign-sinh";
 }
 );
@@ -87,7 +87,7 @@ width = 165;
 );
 };
 };
-width = 1130;
+width = 1283;
 }
 );
 unicode = 3475;

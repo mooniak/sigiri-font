@@ -10,7 +10,7 @@ ref = "vocalicl-sinh";
 },
 {
 alignment = -1;
-pos = (1179,0);
+pos = (1338,0);
 ref = "vocaliclsign-sinh";
 }
 );
@@ -86,7 +86,7 @@ width = 144;
 );
 };
 };
-width = 1510;
+width = 1714;
 }
 );
 unicode = 3472;

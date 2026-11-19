@@ -11,7 +11,7 @@ ref = "dRa-sinh";
 },
 {
 alignment = -1;
-pos = (4,-1);
+pos = (5,-1);
 ref = "iisign-sinh.alt3";
 }
 );
@@ -71,7 +71,7 @@ width = 109;
 );
 };
 };
-width = 498;
+width = 565;
 }
 );
 }

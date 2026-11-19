@@ -10,7 +10,7 @@ ref = "ka-sinh";
 },
 {
 alignment = -1;
-pos = (749,-1);
+pos = (850,-1);
 ref = "iisign-sinh.alt1";
 }
 );
@@ -78,7 +78,7 @@ width = 93;
 );
 };
 };
-width = 765;
+width = 868;
 }
 );
 }

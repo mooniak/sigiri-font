@@ -8,7 +8,7 @@ shapes = (
 ref = "mba-sinh";
 },
 {
-pos = (620,1);
+pos = (704,1);
 ref = "usign-sinh";
 }
 );
@@ -68,7 +68,7 @@ width = 143;
 );
 };
 };
-width = 625;
+width = 709;
 }
 );
 }

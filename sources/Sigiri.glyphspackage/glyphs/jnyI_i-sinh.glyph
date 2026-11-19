@@ -10,7 +10,7 @@ ref = "jnya-sinh";
 },
 {
 alignment = -1;
-pos = (670,-12);
+pos = (760,-14);
 ref = "iisign-sinh.alt3";
 scale = (1,1.0237);
 }
@@ -95,7 +95,7 @@ width = 127;
 );
 };
 };
-width = 1161;
+width = 1318;
 }
 );
 }

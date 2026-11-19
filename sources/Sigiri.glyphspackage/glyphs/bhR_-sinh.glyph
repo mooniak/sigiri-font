@@ -10,7 +10,7 @@ ref = "bh-sinh";
 },
 {
 alignment = -1;
-pos = (779,0);
+pos = (884,0);
 ref = "rasign-sinh.long";
 }
 );
@@ -78,7 +78,7 @@ width = 160;
 );
 };
 };
-width = 821;
+width = 932;
 }
 );
 }

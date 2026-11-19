@@ -7,7 +7,7 @@ layerId = m001;
 shapes = (
 {
 alignment = -1;
-pos = (713,0);
+pos = (809,0);
 ref = "vocaliclsign-sinh";
 },
 {
@@ -71,7 +71,7 @@ width = 144;
 );
 };
 };
-width = 1044;
+width = 1185;
 }
 );
 subCategory = Spacing;

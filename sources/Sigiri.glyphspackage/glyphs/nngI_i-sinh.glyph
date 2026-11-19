@@ -10,7 +10,7 @@ ref = "nnga-sinh";
 },
 {
 alignment = -1;
-pos = (899,-1);
+pos = (1020,-1);
 ref = "iisign-sinh.alt2";
 }
 );
@@ -110,7 +110,7 @@ width = 93;
 );
 };
 };
-width = 903;
+width = 1025;
 }
 );
 }

@@ -6,7 +6,7 @@ layers = (
 layerId = m001;
 shapes = (
 {
-pos = (703,-3);
+pos = (798,-3);
 ref = "virama-sinh";
 },
 {
@@ -61,7 +61,7 @@ width = 136;
 );
 };
 };
-width = 698;
+width = 792;
 }
 );
 subCategory = Spacing;

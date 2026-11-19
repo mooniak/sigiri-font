@@ -3,7 +3,7 @@ glyphname = space;
 layers = (
 {
 layerId = m001;
-width = 301;
+width = 342;
 }
 );
 unicode = 32;

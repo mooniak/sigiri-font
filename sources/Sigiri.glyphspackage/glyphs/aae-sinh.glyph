@@ -6,7 +6,7 @@ layerId = m001;
 shapes = (
 {
 alignment = -1;
-pos = (526,0);
+pos = (597,0);
 ref = "aaesign-sinh";
 },
 {
@@ -62,7 +62,7 @@ width = 140;
 );
 };
 };
-width = 848;
+width = 962;
 }
 );
 unicode = 3464;

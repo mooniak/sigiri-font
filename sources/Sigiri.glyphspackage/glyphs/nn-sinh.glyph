@@ -8,7 +8,7 @@ shapes = (
 ref = "nna-sinh";
 },
 {
-pos = (841,-3);
+pos = (955,-3);
 ref = "virama-sinh";
 }
 );
@@ -60,7 +60,7 @@ width = 148;
 );
 };
 };
-width = 864;
+width = 981;
 }
 );
 }

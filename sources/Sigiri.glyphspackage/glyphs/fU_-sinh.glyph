@@ -5,7 +5,7 @@ layers = (
 layerId = m001;
 shapes = (
 {
-pos = (661,0);
+pos = (750,0);
 ref = "usign-sinh";
 },
 {
@@ -48,7 +48,7 @@ width = 143;
 );
 };
 };
-width = 678;
+width = 770;
 }
 );
 }

@@ -6,7 +6,7 @@ layerId = m001;
 shapes = (
 {
 alignment = -1;
-pos = (732,0);
+pos = (831,0);
 ref = "rasign-sinh.long";
 },
 {
@@ -62,7 +62,7 @@ width = 160;
 );
 };
 };
-width = 735;
+width = 834;
 }
 );
 }

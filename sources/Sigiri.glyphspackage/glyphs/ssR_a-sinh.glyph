@@ -11,7 +11,7 @@ ref = "ssa-sinh";
 },
 {
 alignment = -1;
-pos = (667,0);
+pos = (757,0);
 ref = "rasign-sinh.short";
 }
 );
@@ -75,7 +75,7 @@ width = 61;
 );
 };
 };
-width = 699;
+width = 793;
 }
 );
 }

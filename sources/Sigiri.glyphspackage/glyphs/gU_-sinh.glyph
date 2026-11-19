@@ -10,7 +10,7 @@ ref = "ga-sinh";
 },
 {
 alignment = -1;
-pos = (733,0);
+pos = (832,0);
 ref = "usign-sinh.alt1";
 }
 );
@@ -86,7 +86,7 @@ width = 160;
 );
 };
 };
-width = 737;
+width = 836;
 }
 );
 }

@@ -10,7 +10,7 @@ ref = "a-sinh";
 },
 {
 alignment = -1;
-pos = (535,0);
+pos = (607,0);
 ref = "aasign-sinh";
 }
 );
@@ -54,7 +54,7 @@ width = 144;
 );
 };
 };
-width = 795;
+width = 902;
 }
 );
 unicode = 3462;

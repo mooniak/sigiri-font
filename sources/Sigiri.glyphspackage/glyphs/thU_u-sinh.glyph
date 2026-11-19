@@ -8,7 +8,7 @@ shapes = (
 ref = "tha-sinh";
 },
 {
-pos = (619,0);
+pos = (703,0);
 ref = "uusign-sinh";
 }
 );
@@ -44,7 +44,7 @@ width = 164;
 );
 };
 };
-width = 625;
+width = 709;
 }
 );
 }

@@ -7,7 +7,7 @@ layerId = m001;
 shapes = (
 {
 alignment = -1;
-pos = (712,0);
+pos = (808,0);
 ref = "aasign_virama-sinh";
 },
 {
@@ -75,7 +75,7 @@ width = 144;
 );
 };
 };
-width = 970;
+width = 1101;
 }
 );
 subCategory = Spacing;

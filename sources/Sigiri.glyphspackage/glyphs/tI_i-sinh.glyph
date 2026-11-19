@@ -10,7 +10,7 @@ ref = "ta-sinh";
 },
 {
 alignment = -1;
-pos = (704,-1);
+pos = (799,-1);
 ref = "iisign-sinh.alt1";
 }
 );
@@ -74,7 +74,7 @@ width = 160;
 );
 };
 };
-width = 736;
+width = 835;
 }
 );
 }

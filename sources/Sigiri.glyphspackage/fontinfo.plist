@@ -623,7 +623,7 @@ name = Regular;
 kerningLTR = {
 m001 = {
 "bIi-sinh" = {
-"ba-sinh" = 10;
+"ba-sinh" = 11.35;
 };
 };
 };

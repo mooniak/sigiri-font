@@ -11,7 +11,7 @@ ref = "yasign-sinh";
 },
 {
 alignment = -1;
-pos = (546,-3);
+pos = (620,-3);
 ref = "virama-sinh";
 }
 );
@@ -55,7 +55,7 @@ width = 136;
 );
 };
 };
-width = 543;
+width = 616;
 }
 );
 }
