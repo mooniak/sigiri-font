@@ -10,6 +10,10 @@ value = (
 {
 name = vendorID;
 value = MNIK;
+},
+{
+name = "Use Typo Metrics";
+value = 1;
 }
 );
 date = "2026-11-17 06:30:36 +0000";
@@ -598,6 +602,38 @@ customParameters = (
 {
 name = "UFO Filename";
 value = AF_Sigiri_UNI.ufo;
+},
+{
+name = typoAscender;
+value = 1000;
+},
+{
+name = typoDescender;
+value = -200;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = hheaAscender;
+value = 1000;
+},
+{
+name = hheaDescender;
+value = -200;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = winAscent;
+value = 1000;
+},
+{
+name = winDescent;
+value = 227;
 }
 );
 id = m001;
