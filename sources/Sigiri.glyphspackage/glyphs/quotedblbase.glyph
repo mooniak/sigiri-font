@@ -6,9 +6,6 @@ layerId = m001;
 shapes = (
 {
 ref = comma;
-},
-{
-ref = comma;
 }
 );
 userData = {

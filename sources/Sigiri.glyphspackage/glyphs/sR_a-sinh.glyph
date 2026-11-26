@@ -12,10 +12,6 @@ ref = "rasign-sinh";
 {
 alignment = -1;
 ref = "sa-sinh";
-},
-{
-alignment = -1;
-ref = "sa-sinh";
 }
 );
 userData = {
