@@ -1,0 +1,107 @@
+{
+  "id": "sigiri",
+  "family": "Sigiri",
+  "scripts": [
+    "Sinh"
+  ],
+  "version": "1.100",
+  "channel": "canary",
+  "commit": "d5a2510f687957dc9b2241fc77cce36729082402",
+  "commit_short": "d5a2510",
+  "ref_name": "dev",
+  "repository": "mooniak/sigiri-font",
+  "run_url": "https://github.com/mooniak/sigiri-font/actions/runs/47043026579",
+  "actor": "pathumego",
+  "generated_at": "2026-12-03T05:31:41Z",
+  "qa": {
+    "profile": "mooniak",
+    "verdict": "fail",
+    "pass_rate": 76,
+    "counts": {
+      "FAIL": 2,
+      "WARN": 13,
+      "SKIP": 50,
+      "INFO": 11,
+      "PASS": 81
+    },
+    "total_checks": 157
+  },
+  "stage": {
+    "n": 9,
+    "name": "Conjunct layer",
+    "cumulative": 100,
+    "total": 110,
+    "gate_met": true,
+    "kernel_checkable_complete": true,
+    "kernel_complete": null,
+    "unverified_kernel_entries": [
+      "classic-conjuncts",
+      "conjunct-i-forms",
+      "ksha",
+      "rakaransaya",
+      "repaya",
+      "yansaya"
+    ]
+  },
+  "files": [
+    {
+      "path": "fonts/otf/SigiriCANARY-Regular.otf",
+      "format": "otf",
+      "bytes": 57364,
+      "sha256": "a2d97dd04d93e5833631f2f2ccb3e6536625122bacc8e560594b908de45990b4",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/ttf/SigiriCANARY-Regular.ttf",
+      "format": "ttf",
+      "bytes": 156092,
+      "sha256": "d0b540f8314327e6e02ea0bf9035bc25371e795cfc689f529090b5e12f2ea359",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/webfonts/SigiriCANARY-Regular.woff2",
+      "format": "woff2",
+      "bytes": 48276,
+      "sha256": "8eb02f016df4e288a1caac8b9c5a7d405184191096977f944ae4f8d00f718d7a",
+      "style": "Regular",
+      "kind": "static"
+    }
+  ],
+  "proof_gate": {
+    "stage": 9,
+    "gated": true,
+    "shown": [
+      "classical-texts",
+      "conjuncts",
+      "devanagari-pangram",
+      "display-strings",
+      "indo-arabic-numerals",
+      "kern-pairs",
+      "libreoffice-ui-strings",
+      "marks",
+      "mixed-script",
+      "multiscript",
+      "numerals",
+      "ot-features",
+      "pali-and-sanskrit-words",
+      "prose",
+      "punctuation",
+      "rakar",
+      "shape-groups",
+      "signs-combinations",
+      "sinhala-alphabet",
+      "sinhala-pangram",
+      "spacing_strings",
+      "structured-texts",
+      "tamil-pangram",
+      "test-texts-stages"
+    ],
+    "withheld": [],
+    "missing_for_next": [
+      "෴"
+    ],
+    "scripts": []
+  }
+}
